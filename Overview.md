@@ -10,5 +10,7 @@ In automata theory, a finite state machine is called a Deterministic Finite Auto
 
 A Non-Deterministic Finite Automaton does not need to obey these restrictions.
 
+Both DFAs and NFAs only recognize regular languages. Thompson's Construction is an algorithm for compiling a regular expression to an NFA that can efficiently perform pattern matching on strings. 
+
 
 
