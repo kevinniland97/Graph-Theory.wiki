@@ -1,6 +1,8 @@
 # **Operators**
 For this project, I first started researching how each of the operators (+, ?, *, ., |) worked and what effect they had on strings that contained them. Below is a summary of what each operator does:
 
+***
+
 ## Plus operator (+)
 In mathematical logic and Computer Science, the Plus operator is a unary operation, either on sets of strings or on sets of symbols or characters. The application of the Plus operator to a set S is written as S+. It is widely used for regular expressions, where it means _**"one or more"**_.
 
@@ -15,3 +17,5 @@ In mathematical logic and Computer Science, the Concatenation operator is a unar
 
 ## Alternation operator (|)
 In mathematical logic and Computer Science,, the Alternation operator is a unary operation, either on sets of strings or on sets of symbols or characters. The application of the Alternation operator to a set S and set T, where S = {a, b, c} and T = {d, e, f} is written as S|T. It is widely used for regular expressions, where it means _**""****_. Therefore, the set S|T can be represented as {a, d, e, b, etc.}.
+
+***
