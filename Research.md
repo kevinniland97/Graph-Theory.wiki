@@ -8,24 +8,34 @@ In mathematical logic and Computer Science, the Plus operator is a unary operati
 
 For example, if the you had an infix of "ca+r", it would match "caaaaaaaaaaar", "car", but not "cr"
 
+![+ operator diagram](https://github.com/kevinniland97/Graph-Theory/blob/master/screenshots/Capture8.PNG)
+
 ## Question mark operator (?)
 In mathematical logic and Computer Science, the Question mark operator is a unary operation, either on sets of strings or on sets of symbols or characters. The application of the Question mark operator to a set S is written as S?. It is widely used for regular expressions, where it means _**"zero or one"**_.
 
 For example, if you had an infix of "ca?r", it would match only "car" or "cr", but not "caar" or anything else.
+
+![? operator diagram](https://github.com/kevinniland97/Graph-Theory/blob/master/screenshots/Capture6.PNG)
 
 ## Kleene star operator (*)
 In mathematical logic and Computer Science, the Kleene star operator is a unary operation, either on sets of strings or on sets of symbols or characters. The application of the Kleene star operator to a set S is written as S*. It is widely used for regular expressions, which is the context in which it was introduced by Stephen Kleene to characterize certain automata, where it means _**"zero or more"**_.
 
 For example, if you had an infix of "fo*", it would match "f", "fo", "foo", and so on.
 
+![* operator diagram](https://github.com/kevinniland97/Graph-Theory/blob/master/screenshots/Capture7.PNG)
+
 ## Concatenation operator (.)
 In mathematical logic and Computer Science, the Concatenation operator is a unary operation, either on sets of strings or on sets of symbols or characters. The application of the Concatenation operator to a set S and set T, where S = {a, b, c} and T = {d, e, f} is written as S.T. It is widely used for regular expressions, where it means _**""**_. Therefore, the set S.T can be represented as {ad, bd, bf, ce, etc.}.
 
 For example, if you had an infix of "a.b", it would match "ab" but not "a", "b", or "abbbb", and so on.
 
+![. operator diagram](https://github.com/kevinniland97/Graph-Theory/blob/master/screenshots/Capture4.PNG)
+
 ## Alternation operator (|)
 In mathematical logic and Computer Science,, the Alternation operator is a unary operation, either on sets of strings or on sets of symbols or characters. The application of the Alternation operator to a set S and set T, where S = {a, b, c} and T = {d, e, f} is written as S|T. It is widely used for regular expressions, where it means _**""****_. Therefore, the set S|T can be represented as {a, d, e, b, etc.}.
 
 For example, if you had the infix "Lo(g|i)c", it would match either "Logc" or "Loic".
+
+![| operator diagram](https://github.com/kevinniland97/Graph-Theory/blob/master/screenshots/Capture5.PNG)
 
 ***
