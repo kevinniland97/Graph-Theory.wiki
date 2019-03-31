@@ -40,6 +40,11 @@ For example, if you had the infix "Lo(g|i)c", it would match either "Logc" or "L
 
 ***
 
+# **Relation to other algorithms**
+Thompson's is one of several algorithms for constructing NFAs from regular expressions; an earlier algorithm was given by [McNaughton and Yamada](https://ieeexplore.ieee.org/document/5221603). Converse to Thompson's construction, [Kleene's algorithm](https://www.revolvy.com/page/Kleene%27s-algorithm) transforms a finite automaton into a regular expression.
+
+[Glushkov's construction algorithm](https://ipfs.io/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Glushkov's_construction_algorithm.html) is similar to Thompson's construction, once the ε-transitions are removed.
+
 # **Further reading**
 * The Shunting Yard Algorithm: http://www.oxfordmathcenter.com/drupal7/node/628
 * Regular Expression Matching: https://swtch.com/~rsc/regexp/regexp1.html (Diagrams shown above were gotten from this website)
