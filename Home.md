@@ -1,5 +1,5 @@
 # **Problem Statement**
-You must write a program in the Python programming language that can build a Non-Deterministic Finite Automaton (NFA) from a regular expression, and can use the NFA to check if the regular expression matches any given string of text. You must write the program from scratch and cannot use the _**re**_ package from the Python standard library nor any other external library.
+You must write a program in the Python programming language that can build a Non-Deterministic Finite Automaton (NFA) from a regular expression, and can use the NFA to check if the [regular expression](https://en.wikipedia.org/wiki/Regular_expression) matches any given string of text. You must write the program from scratch and cannot use the _**re**_ package from the Python standard library nor any other external library.
 
 ***
 
