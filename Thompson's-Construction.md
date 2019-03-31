@@ -1,2 +1,0 @@
-# **Definition**
-In Computer Science, Thompson's construction algorithm, also called the McNaughton-Yamada-Thompson algorithm, is a method of transforming a regular expression into an equivalent Non-Deterministic Finite Automaton (NFA). This NFA can be used to match strings against the regular expression. This algorithm is credited to Ken Thompson.
