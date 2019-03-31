@@ -39,3 +39,8 @@ For example, if you had the infix "Lo(g|i)c", it would match either "Logc" or "L
 ![| operator diagram](https://github.com/kevinniland97/Graph-Theory/blob/master/screenshots/Capture5.PNG)
 
 ***
+
+# **Further reading**
+* The Shunting Yard Algorithm: http://www.oxfordmathcenter.com/drupal7/node/628
+* Regular Expression Matching: https://swtch.com/~rsc/regexp/regexp1.html (Diagrams shown above were gotten from this website)
+* Thompson's Construction: https://www.cs.york.ac.uk/fp/lsa/lectures/REToC.pdf
